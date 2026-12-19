@@ -1,0 +1,3 @@
+numpy==2.3.5
+torch>=2.5
+pygame==2.6.1

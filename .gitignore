@@ -1,0 +1,23 @@
+# Regenerate locally
+/data/
+/runs/
+/build/
+/dist/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.safetensors
+*.zip
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
